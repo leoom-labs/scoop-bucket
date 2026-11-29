@@ -1,13 +1,13 @@
 {
-    "version": "0.1.3",
+    "version": "0.1.4",
     "description": "Numerical workspace that runs a subset of the MATLAB language",
     "homepage": "https://matrust.dev",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/leoom-labs/matrust/releases/download/v0.1.3/MatRust-0.1.3-windows-x64.zip",
-            "hash": "010a24f424a9518f688fefc55401b93dc9ebb9f00b2ba2eb833b948df77ac769",
-            "extract_dir": "MatRust-0.1.3-windows-x64"
+            "url": "https://github.com/leoom-labs/matrust/releases/download/v0.1.4/MatRust-0.1.4-windows-x64.zip",
+            "hash": "e999387baf8ff9bdf83555455ddcce3c9f09293f414e9d0c219779b16f84985b",
+            "extract_dir": "MatRust-0.1.4-windows-x64"
         }
     },
     "bin": [
